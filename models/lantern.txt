@@ -1,0 +1,4 @@
+mesh antenna.glb size=34.344037 at=0.000000,-15.626919,-1.612675
+material pearl glow #43F9FF bright=1.6
+animate pearl "Light_Emissive_Intensity" .8 2.5 period=2.4
+sphere pearl r=3.58 at=0,-29.282083,7.381834

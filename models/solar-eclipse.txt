@@ -1,0 +1,31 @@
+ball hidden
+material clear glass #51616B opacity=.08 rough=.13
+material glint glass #A7C4D3 opacity=.55 rough=.15
+sphere clear r=50
+sphere glint r=.85 at=20,38,24
+sphere glint r=.4 at=22,38,22
+sphere glint r=.75 at=-38,19,-24
+sphere glint r=.45 at=4,-41,27
+material obsidian plastic #030305 rough=.67
+mesh eclipse.glb node=Shell material=obsidian size=95.7432000 at=0.0000000,-0.0000000,-47.8716000
+group edge facing
+material Base glow #FF3503 bright=1.2
+mesh eclipse.glb node=Base material=Base size=97.2470744 at=12.5754044,-0.0043809,-48.6191563
+material Heat0 glow #FFAA19 bright=1.6
+animate Heat0 "Light_Emissive_Intensity" .08 3.6 period=1.62 phase=0
+mesh eclipse.glb node=Heat0 material=Heat0 size=97.7380571 at=12.8091711,-0.0048827,-48.8398628
+material Heat1 glow #FFAA19 bright=1.6
+animate Heat1 "Light_Emissive_Intensity" .08 3.6 period=1.62 phase=-60
+mesh eclipse.glb node=Heat1 material=Heat1 size=97.7380571 at=13.2526016,-0.0048827,-48.8731278
+material Heat2 glow #FFAA19 bright=1.6
+animate Heat2 "Light_Emissive_Intensity" .08 3.6 period=1.62 phase=-120
+mesh eclipse.glb node=Heat2 material=Heat2 size=97.7502607 at=8.1104742,-0.0000000,-48.8751304
+material Heat3 glow #FFAA19 bright=1.6
+animate Heat3 "Light_Emissive_Intensity" .08 3.6 period=1.62 phase=-180
+mesh eclipse.glb node=Heat3 material=Heat3 size=97.7502607 at=9.7218605,-0.0000000,-48.8751304
+material Heat4 glow #FFAA19 bright=1.6
+animate Heat4 "Light_Emissive_Intensity" .08 3.6 period=1.62 phase=-240
+mesh eclipse.glb node=Heat4 material=Heat4 size=97.6203567 at=11.8602476,-0.0000000,-48.8101783
+material Heat5 glow #FFAA19 bright=1.6
+animate Heat5 "Light_Emissive_Intensity" .08 3.6 period=1.62 phase=-300
+mesh eclipse.glb node=Heat5 material=Heat5 size=97.2655185 at=14.5109299,-0.0000000,-48.6327593

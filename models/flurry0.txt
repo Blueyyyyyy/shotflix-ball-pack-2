@@ -1,0 +1,7 @@
+material snow glow #DFF5FF bright=.9
+sphere snow r=0.46 at=25.26,0.00,1.04
+sphere snow r=0.71 at=8.75,15.16,-2.76
+sphere snow r=0.50 at=-4.96,8.59,2.87
+sphere snow r=0.68 at=-14.44,0.00,2.90
+sphere snow r=0.52 at=-10.85,-18.79,-0.45
+sphere snow r=0.55 at=5.43,-9.41,-1.19

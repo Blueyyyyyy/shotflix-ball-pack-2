@@ -1,0 +1,21 @@
+ball hidden
+material black plastic #10081E rough=.66
+mesh dark-light.glb node=Shell material=black size=98.1 at=0,0,-49.05
+material UVHalo glow #46349F bright=1.06
+mesh dark-light.glb node=UVHalo material=UVHalo size=98.5354480 at=0.0353689,0.0008395,-49.2318587
+material Pink glow #FF198B bright=2.65
+mesh dark-light.glb node=Pink material=Pink size=97.0226456 at=-2.6321536,-0.4373709,-47.6671606
+material PinkCore glow #FF62C7 bright=3.65
+mesh dark-light.glb node=PinkCore material=PinkCore size=96.9380982 at=-2.3256165,-0.8683944,-47.4952471
+material Cyan glow #00D9FF bright=2.65
+mesh dark-light.glb node=Cyan material=Cyan size=98.9558209 at=2.6382007,-0.0159137,-49.3173505
+material CyanCore glow #65ECFF bright=3.65
+mesh dark-light.glb node=CyanCore material=CyanCore size=99.3333390 at=2.8292224,-0.0345609,-49.2357826
+material Lime glow #A4FF0B bright=2.65
+mesh dark-light.glb node=Lime material=Lime size=96.8330719 at=0.5401086,-0.1559502,-42.8650511
+material LimeCore glow #D1FF4C bright=3.65
+mesh dark-light.glb node=LimeCore material=LimeCore size=95.6895763 at=0.4193940,-0.5020583,-41.9912728
+material Violet glow #9740FF bright=2.65
+mesh dark-light.glb node=Violet material=Violet size=98.8442521 at=-0.0382342,-0.5689128,-46.7179275
+material VioletCore glow #BD72FF bright=3.65
+mesh dark-light.glb node=VioletCore material=VioletCore size=99.0966755 at=-0.1698277,-1.4480304,-46.5122303

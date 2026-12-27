@@ -1,0 +1,1 @@
+mesh origami-wings.glb size=97.396692 at=0,0,-8.000000

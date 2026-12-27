@@ -1,0 +1,9 @@
+ball hidden
+material water glass #B3D7EB opacity=.09 rough=.14
+material bubble glass #ABFBFF opacity=.55 rough=.12
+sphere water r=50
+sphere bubble r=1.2 at=30,25,26
+sphere bubble r=.65 at=31,26,24
+sphere bubble r=1.1 at=-31,33,-11
+sphere bubble r=.8 at=-32,32,-14
+sphere bubble r=.9 at=7,-42,20

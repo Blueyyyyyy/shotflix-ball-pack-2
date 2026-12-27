@@ -1,0 +1,8 @@
+ball hidden
+material bubble glass #B6DCFA opacity=.065 rough=.12
+material glint glass #B7E8FF opacity=.56 rough=.12
+sphere bubble r=50
+sphere glint r=.9 at=29,31,24
+sphere glint r=.55 at=31,29,23
+sphere glint r=.75 at=-35,20,-28
+sphere glint r=.65 at=-21,-35,27

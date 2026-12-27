@@ -1,0 +1,11 @@
+ball hidden
+material ocean glass #0752C6 opacity=.48 rough=.15
+material bead glass #81E5FF opacity=.85 rough=.15
+sphere ocean r=50
+sphere bead r=1.5 at=41,6,18
+sphere bead r=.8 at=42,3,15
+sphere bead r=.6 at=43,1,12
+sphere bead r=1.35 at=-20,37,-16
+sphere bead r=.7 at=-23,37,-13
+sphere bead r=.9 at=-31,-10,31
+sphere bead r=.65 at=-33,-12,28

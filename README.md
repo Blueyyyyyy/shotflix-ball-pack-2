@@ -1,0 +1,33 @@
+# ShotFlix Ball Pack 2
+
+I made 10 custom balls for Ballest of Them All.
+
+| Deep Sea | Solar Eclipse | Koi Pond | Geode | Snow Globe |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Deep Sea](previews/deep-sea.png) | ![Solar Eclipse](previews/solar-eclipse.png) | ![Koi Pond](previews/koi-pond.png) | ![Geode](previews/geode.png) | ![Snow Globe](previews/snow-globe.png) |
+
+| Blacklight | Porcelain | Paper Crane | Rocket League | Poké Ball |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Blacklight](previews/blacklight.png) | ![Porcelain](previews/porcelain.png) | ![Paper Crane](previews/paper-crane.png) | ![Rocket League](previews/rocket-league.png) | ![Poké Ball](previews/poke-ball.png) |
+
+Pick a ball in **Customize > Local**. Select Rocket League or Poké Ball to see its dropdown. Open **Settings > Ball description** for the labeled lineup and descriptions.
+
+Requires Ballest Plugin Manager 0.40.2 or newer.
+
+The Home Screen uses simpler models. Full effects play in Customize and in-game. Replays and personal-best ghosts use your selected Public skin.
+
+## Updates
+
+### v1.0.0
+
+- Deep Sea has a glowing anglerfish lure. Solar Eclipse has a moving ring of fire.
+- Two koi swim in Koi Pond. Snow falls over a village in Snow Globe.
+- Geode pulses pink and purple. Blacklight has glowing neon streaks.
+- Porcelain has blue dragons and gold cracks. Paper Crane opens its wings in flight and folds them on landing.
+- Rocket League has white, green and orange lights. White is the default.
+- Poké Ball includes Great, Ultra, Master and Premier designs. All five have recessed belts and raised buttons. Premier has a red belt.
+- The variant dropdowns can briefly move the list or flash the Public preview when you switch designs.
+
+## Credits
+
+[Ball - Rocket League](https://sketchfab.com/3d-models/ball-rocket-league-2c8911aa1dcd4c53bad842f2d354dfe2) by [Jako](https://sketchfab.com/fairlight51) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). ShotFlix centered and scaled the model, separated the light surfaces, and added selectable emissive colors and a preview.

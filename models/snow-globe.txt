@@ -1,0 +1,7 @@
+ball hidden
+material shell glass #A1D9FF opacity=.15 rough=.12
+material detail glass #C1E9FF opacity=.52 rough=.14
+sphere shell r=50
+sphere detail r=.8 at=32,31,18
+sphere detail r=.45 at=31,33,16
+sphere detail r=.68 at=-40,23,-15

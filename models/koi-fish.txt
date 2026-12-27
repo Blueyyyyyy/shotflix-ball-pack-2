@@ -1,0 +1,1 @@
+mesh koi-fish.glb size=48 at=0,0,-6.58824

@@ -1,0 +1,4 @@
+material lake glass #087CDC opacity=.64 rough=.14
+mesh pond.glb size=96 at=0,0,-47.9904 material=lake
+material surface glass #55CFFF opacity=.47 rough=.18
+mesh pond-surface.glb size=83.13844 at=0,0,24 material=surface

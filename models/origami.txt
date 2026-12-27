@@ -1,0 +1,1 @@
+mesh origami.glb node=paper size=99.0 at=0,0,-48.60000000000001
