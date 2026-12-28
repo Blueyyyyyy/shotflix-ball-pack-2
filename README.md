@@ -18,6 +18,11 @@ The Home Screen uses simpler models. Full effects play in Customize and in-game.
 
 ## Updates
 
+### v1.1.0
+
+- Dive Ball joins the Poké Ball dropdown as the sixth design.
+- Poké Ball and Rocket League variants use a rolling model in gameplay and restore the selected design after a laser respawn.
+
 ### v1.0.0
 
 - Deep Sea has a glowing anglerfish lure. Solar Eclipse has a moving ring of fire.

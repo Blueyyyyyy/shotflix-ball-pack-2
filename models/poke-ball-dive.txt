@@ -1,0 +1,17 @@
+ball hidden
+material Upper plastic #72CFF1 rough=.2
+mesh dive.glb node=Upper material=Upper size=97.686567 at=-1.295500,-0.000000,3.099780
+material Lower plastic #72CFF1 rough=.2
+mesh dive.glb node=Lower material=Lower size=97.686567 at=-1.295500,-0.000000,-30.022016
+material Belt plastic #191A20 rough=.2
+mesh dive.glb node=Belt material=Belt size=93.599998 at=0.000000,-0.000000,-3.450000
+material Frame plastic #191A20 rough=.2
+mesh dive.glb node=Frame material=Frame size=31.600000 at=45.299999,-0.000000,-15.800000
+material Button plastic #E6E9EF rough=.2
+mesh dive.glb node=Button material=Button size=20.200001 at=48.425001,-0.000000,-10.100000
+material Foam plastic #F7FAFF rough=.2
+mesh dive.glb node=Foam material=Foam size=84.555093 at=-0.022461,-0.000000,24.771134
+material Sea plastic #075FA9 rough=.2
+mesh dive.glb node=Sea material=Sea size=88.810883 at=1.623821,-0.000000,-49.000000
+material Drop plastic #72CFF1 rough=.2
+mesh dive.glb node=Drop material=Drop size=15.654607 at=21.438384,-0.000000,40.047594

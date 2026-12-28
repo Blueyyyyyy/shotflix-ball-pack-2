@@ -1,5 +1,5 @@
 const array<string> ids = {"deep-sea", "solar-eclipse", "koi-pond", "geode", "snow-globe", "blacklight", "porcelain", "paper-crane", "rocket-league", "poke-ball"};
-const array<string> names = {"Deep Sea", "Solar Eclipse", "Koi Pond", "Geode", "Snow Globe", "Blacklight", "Porcelain", "Paper Crane", "Rocket League", "Poké Ball"};
+const array<string> names = {"Deep Sea", "Solar Eclipse", "Koi Pond", "Geode", "Snow Globe", "Blacklight", "Porcelain", "Paper Crane", "Rocket League", "PokÃ© Ball"};
 const string prefix = "shotflix-ball-pack-2.";
 string folder;
 string equipped;
@@ -37,8 +37,6 @@ void Main()
 void OnDisabled()
 {
     ClearEffects();
-    for (uint i = 0; i < ids.length(); ++i)
-        Cosmetics::RemoveBall(prefix + ids[i]);
 }
 
 void RegisterNext()
@@ -48,7 +46,7 @@ void RegisterNext()
 
     string id = ids[registered];
     if (Cosmetics::AddBall(prefix + id, names[registered], "", folder + "previews/" + id + ".png",
-                           SkinPath(id)))
+                           IsVariant(prefix + id) ? folder + "models/home-" + id + ".txt" : SkinPath(id)))
         loaded++;
     else
     {
@@ -96,6 +94,7 @@ void ClearEffects()
 {
     ClearCountdownBall();
     ClearInterior();
+    ClearVariant();
 }
 
 void Update(float dt)
@@ -165,6 +164,7 @@ void Update(float dt)
         ClearCountdownBall();
 
     UpdateInterior(selected, hasBall, x, y, z, dt);
+    UpdateVariant(selected, hasBall, x, y, z, reset ? 0 : dx, reset ? 0 : dy);
     equipped = selected;
     mapNumber = currentMap;
     hadBall = hasBall;

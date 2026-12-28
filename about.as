@@ -12,9 +12,8 @@ const string ballDescriptions =
     "Porcelain pairs blue dragons with gold cracks.\n"
     "Paper Crane spreads its wings in flight.\n"
     "Rocket League lights come in white, green or orange.\n"
-    "Poké Ball has five designs. Use the dropdown\n"
+    "PokÃ© Ball has six designs. Use the dropdown\n"
     "in Customize for either of the last two balls.";
-
 UI::Window@ settingsLineup;
 
 void MakePackInfo()
@@ -94,22 +93,13 @@ void UpdateLeagueMenu(const string &in selected)
     if (!leagueWindow.visible || !leagueColors.Changed()) return;
     int choice = leagueColors.selected;
     if (choice == leagueColor || choice < 0 || choice >= int(leagueSuffix.length())) return;
-    int previous = leagueColor;
     leagueColor = choice;
-    Cosmetics::RemoveBall(selected);
-    if (!Cosmetics::AddBall(selected, "Rocket League", "", folder + "previews/rocket-league.png", SkinPath("rocket-league")))
-    {
-        leagueColor = previous;
-        leagueColors.selected = previous;
-        Cosmetics::AddBall(selected, "Rocket League", "", folder + "previews/rocket-league.png", SkinPath("rocket-league"));
-    }
-    else Storage::Set("league-light", leagueSuffix[leagueColor]);
-    Cosmetics::Equip(Cosmetics::Ball, selected);
+    Storage::Set("league-light", leagueSuffix[leagueColor]);
 }
 
 UI::Window@ pokeWindow;
 UI::Dropdown@ pokeMenu;
-const array<string> pokeSuffix = {"", "-great", "-ultra", "-master", "-premier"};
+const array<string> pokeSuffix = {"", "-great", "-ultra", "-master", "-premier", "-dive"};
 int pokeChoice;
 
 void MakePokeMenu()
@@ -121,14 +111,15 @@ void MakePokeMenu()
     pokeWindow.SetPivot(0, 0);
     pokeWindow.SetBlocksClicks(true);
     pokeWindow.SetBackground(.026f, .034f, .051f, .92f);
-    pokeWindow.AddText("Poké Ball design", 18);
+    pokeWindow.AddText("PokÃ© Ball design", 18);
     pokeWindow.NewRow();
     @pokeMenu = pokeWindow.AddDropdown(208);
-    pokeMenu.AddOption("Poké Ball");
+    pokeMenu.AddOption("PokÃ© Ball");
     pokeMenu.AddOption("Great Ball");
     pokeMenu.AddOption("Ultra Ball");
     pokeMenu.AddOption("Master Ball");
     pokeMenu.AddOption("Premier Ball");
+    pokeMenu.AddOption("Dive Ball");
     pokeMenu.selected = pokeChoice;
     pokeWindow.visible = false;
 }
@@ -141,15 +132,6 @@ void UpdatePokeMenu(const string &in selected)
     if (!pokeWindow.visible || !pokeMenu.Changed()) return;
     int choice = pokeMenu.selected;
     if (choice == pokeChoice || choice < 0 || choice >= int(pokeSuffix.length())) return;
-    int previous = pokeChoice;
     pokeChoice = choice;
-    Cosmetics::RemoveBall(selected);
-    if (!Cosmetics::AddBall(selected, "Poké Ball", "", folder + "previews/poke-ball.png", SkinPath("poke-ball")))
-    {
-        pokeChoice = previous;
-        pokeMenu.selected = previous;
-        Cosmetics::AddBall(selected, "Poké Ball", "", folder + "previews/poke-ball.png", SkinPath("poke-ball"));
-    }
-    else Storage::Set("poke-design", pokeSuffix[pokeChoice]);
-    Cosmetics::Equip(Cosmetics::Ball, selected);
+    Storage::Set("poke-design", pokeSuffix[pokeChoice]);
 }
