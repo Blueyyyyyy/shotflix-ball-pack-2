@@ -27,6 +27,8 @@ void ClearVariant()
     variantModel = 0;
 
     variantPath = "";
+    previewDragging = false;
+    previewYaw = previewPitch = 0;
 
     variantX = variantY = variantZ = 0;
 
@@ -84,6 +86,38 @@ void RollVariant(double dx, double dy)
 
 
 
+double previewYaw, previewPitch;
+bool previewDragging;
+float previousMouseX, previousMouseY;
+
+void RotatePreview(double x, double y, double z, double radius, double facing)
+{
+    float mx, my;
+    if (!Input::Down(Input::MouseLeft) || !Input::MousePosition(mx, my))
+        previewDragging = false;
+    else
+    {
+        if (previewDragging)
+        {
+            previewYaw += (mx - previousMouseX) * .65;
+            previewPitch += (my - previousMouseY) * .65;
+        }
+        else
+        {
+            double ox, oy, oz, dx, dy, dz;
+            if (Camera::Deproject(mx, my, ox, oy, oz, dx, dy, dz))
+            {
+                double cx = x - ox, cy = y - oy, cz = z - oz;
+                double along = cx * dx + cy * dy + cz * dz;
+                previewDragging = along > 0 && cx*cx + cy*cy + cz*cz - along*along <= radius*radius;
+            }
+        }
+        previousMouseX = mx;
+        previousMouseY = my;
+    }
+    Draw::Turn(variantModel, previewPitch, facing + previewYaw, 0);
+}
+
 void UpdateVariant(const string &in selected, bool hasBall, double x, double y, double z, double dx, double dy)
 
 {
@@ -128,7 +162,7 @@ void UpdateVariant(const string &in selected, bool hasBall, double x, double y, 
 
     if (preview)
 
-        Draw::Turn(variantModel, 0, facing, 0);
+        RotatePreview(px, py, pz, radius, facing);
 
     else
 

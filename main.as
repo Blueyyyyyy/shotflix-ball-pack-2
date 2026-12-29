@@ -5,17 +5,12 @@ string folder;
 string equipped;
 string savedBall;
 string restoreBall;
-string respawnSkin;
-int countdownBall;
 uint registered;
 uint loaded;
 double nextRegistration;
 int mapNumber = -1;
 int lastRunId = -1;
 int lastRespawns;
-int lastFalls;
-bool recoveringSkin;
-bool rebuildAfterCountdown;
 bool hadBall;
 double lastX, lastY, lastZ;
 const double rollingSkinScale = .95;
@@ -81,18 +76,8 @@ string RememberBall()
     return selected;
 }
 
-void ClearCountdownBall()
-{
-    if (countdownBall == 0)
-        return;
-    Draw::Remove(countdownBall);
-    countdownBall = 0;
-    Race::HideBall(false);
-}
-
 void ClearEffects()
 {
-    ClearCountdownBall();
     ClearInterior();
     ClearVariant();
 }
@@ -105,14 +90,6 @@ void Update(float dt)
         RegisterNext();
         nextRegistration = Host::Time() + .08;
     }
-    bool restoringSkin = respawnSkin != "";
-    if (restoringSkin)
-    {
-        if (Cosmetics::Equipped(Cosmetics::Ball) == "")
-            Cosmetics::Equip(Cosmetics::Ball, respawnSkin);
-        respawnSkin = "";
-    }
-
     double x, y, z;
     bool hasBall = Race::BallPosition(x, y, z);
     string selected = RememberBall();
@@ -121,48 +98,16 @@ void Update(float dt)
     int currentMap = Host::MapNumber();
     int runId = Race::RunId();
     int respawns = Race::Respawns();
-    int falls = Race::Falls();
-    bool sameSkin = currentMap == mapNumber && selected == equipped && selected.findFirst(prefix) == 0;
-    recoveringSkin = sameSkin && (recoveringSkin || falls > lastFalls);
     bool respawned = hasBall && currentMap == mapNumber &&
                      ((runId >= 0 && (!hadBall || runId != lastRunId)) || respawns != lastRespawns);
-    rebuildAfterCountdown = sameSkin && (rebuildAfterCountdown || (recoveringSkin && respawned));
     lastRunId = runId;
     lastRespawns = respawns;
-    lastFalls = falls;
-
-    if (rebuildAfterCountdown && hasBall && Race::IsActive() && Cosmetics::Equip(Cosmetics::Ball, ""))
-    {
-        respawnSkin = selected;
-        recoveringSkin = false;
-        rebuildAfterCountdown = false;
-    }
-
     double dx = x - lastX, dy = y - lastY, dz = z - lastZ;
     bool jumped = hasBall && hadBall && dx * dx + dy * dy + dz * dz > 560 * 560
                   && dt < .075;
     bool reset = currentMap != mapNumber || selected != equipped || hadBall != hasBall || jumped || respawned;
     if (reset)
         ClearEffects();
-    // Re-equipping during the countdown restarts it. Show a separate model
-    // until the host can rebuild the worn skin after the countdown.
-    if (rebuildAfterCountdown && hasBall)
-    {
-        if (countdownBall == 0)
-        {
-            countdownBall = Draw::Model(SkinPath(selected.substr(prefix.length())));
-            if (countdownBall != 0)
-            {
-                Draw::Scale(countdownBall, rollingSkinScale);
-                Race::HideBall(true);
-            }
-        }
-        if (countdownBall != 0)
-            Draw::Move(countdownBall, x, y, z);
-    }
-    else if (!restoringSkin && respawnSkin == "")
-        ClearCountdownBall();
-
     UpdateInterior(selected, hasBall, x, y, z, dt);
     UpdateVariant(selected, hasBall, x, y, z, reset ? 0 : dx, reset ? 0 : dy);
     equipped = selected;

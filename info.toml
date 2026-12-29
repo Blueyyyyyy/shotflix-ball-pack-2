@@ -1,9 +1,9 @@
 [meta]
-name = "ShotFlix Ball Pack 2"
-version = "1.1.0"
+name = "ShotFlix Ballpack 2"
+version = "1.1.1"
 author = "ShotFlix"
-description = "I made 10 custom balls. Deep Sea, Solar Eclipse, Koi Pond, Geode, Snow Globe, Blacklight, Porcelain, Paper Crane, Rocket League, and Poké Ball. See Settings for more info."
-min_host = "0.40.2"
+description = "I made 10 custom balls. Deep Sea, Solar Eclipse, Koi Pond, Geode, Snow Globe, Blacklight, Porcelain, Paper Crane, Rocket League, and PokÃ© Ball. See Settings for more info."
+min_host = "0.40.5"
 icon = "icon.png"
 
 [script]

@@ -1,4 +1,4 @@
-# ShotFlix Ball Pack 2
+# ShotFlix Ballpack 2
 
 I made 10 custom balls for Ballest of Them All.
 
@@ -12,11 +12,17 @@ I made 10 custom balls for Ballest of Them All.
 
 Pick a ball in **Customize > Local**. Select Rocket League or Poké Ball to see its dropdown. Open **Settings > Ball description** for the labeled lineup and descriptions.
 
-Requires Ballest Plugin Manager 0.40.2 or newer.
+Requires Ballest Plugin Manager 0.40.5 or newer.
 
 The Home Screen uses simpler models. Full effects play in Customize and in-game. Replays and personal-best ghosts use your selected Public skin.
 
 ## Updates
+
+### v1.1.1
+
+Removed the laser re-equip workaround and temporary countdown model. Poké Ball and Rocket League now rotate when dragged in Customize. The pack retains Dive Ball and the existing design dropdowns.
+
+The host handles finish detection and laser recovery. The pack applies no timing adjustment.
 
 ### v1.1.0
 
