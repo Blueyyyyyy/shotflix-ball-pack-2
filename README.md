@@ -18,6 +18,10 @@ The Home Screen uses simpler models. Full effects play in Customize and in-game.
 
 ## Updates
 
+### v1.1.2
+
+Corrected the UTF-8 spelling of Poké Ball in the plugin description.
+
 ### v1.1.1
 
 Removed the laser re-equip workaround and temporary countdown model. Poké Ball and Rocket League now rotate when dragged in Customize. The pack retains Dive Ball and the existing design dropdowns.
