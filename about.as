@@ -35,7 +35,7 @@ void MakePackInfo()
     settingsDetails.SetWidth(390);
     settingsLineup.NewRow();
     UI::Text@ settingsNote = settingsLineup.AddText(
-        "The Home Screen uses placeholder models.\n"
+        "Rocket League and Poké Ball use your saved design.\n"
         "Full effects play in Customize and in-game.\n"
         "Replays and PB ghosts use your\n"
         "selected Public skin.", 14);
@@ -63,6 +63,20 @@ string SkinPath(const string &in id)
 {
     if (id == "poke-ball") return folder + "models/" + id + pokeSuffix[pokeChoice] + ".txt";
     return folder + "models/" + id + (id == "rocket-league" ? leagueSuffix[leagueColor] : "") + ".txt";
+}
+
+void RestoreDesign(const string &in id)
+{
+    if (id == "rocket-league" && leagueColor != 0 && !Cosmetics::SetBallModel(prefix + id, SkinPath(id)))
+    {
+        leagueColors.selected = leagueColor = 0;
+        Storage::Set("league-light", "");
+    }
+    if (id == "poke-ball" && pokeChoice != 0 && !Cosmetics::SetBallModel(prefix + id, SkinPath(id)))
+    {
+        pokeMenu.selected = pokeChoice = 0;
+        Storage::Set("poke-design", "");
+    }
 }
 
 void MakeLeagueMenu()
@@ -93,6 +107,11 @@ void UpdateLeagueMenu(const string &in selected)
     if (!leagueWindow.visible || !leagueColors.Changed()) return;
     int choice = leagueColors.selected;
     if (choice == leagueColor || choice < 0 || choice >= int(leagueSuffix.length())) return;
+    if (!Cosmetics::SetBallModel(prefix + "rocket-league", folder + "models/rocket-league" + leagueSuffix[choice] + ".txt"))
+    {
+        leagueColors.selected = leagueColor;
+        return;
+    }
     leagueColor = choice;
     Storage::Set("league-light", leagueSuffix[leagueColor]);
 }
@@ -132,6 +151,11 @@ void UpdatePokeMenu(const string &in selected)
     if (!pokeWindow.visible || !pokeMenu.Changed()) return;
     int choice = pokeMenu.selected;
     if (choice == pokeChoice || choice < 0 || choice >= int(pokeSuffix.length())) return;
+    if (!Cosmetics::SetBallModel(prefix + "poke-ball", folder + "models/poke-ball" + pokeSuffix[choice] + ".txt"))
+    {
+        pokeMenu.selected = pokeChoice;
+        return;
+    }
     pokeChoice = choice;
     Storage::Set("poke-design", pokeSuffix[pokeChoice]);
 }

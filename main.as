@@ -40,9 +40,11 @@ void RegisterNext()
         return;
 
     string id = ids[registered];
-    if (Cosmetics::AddBall(prefix + id, names[registered], "", folder + "previews/" + id + ".png",
-                           IsVariant(prefix + id) ? folder + "models/home-" + id + ".txt" : SkinPath(id)))
+    if (Cosmetics::AddBall(prefix + id, names[registered], "", folder + "previews/" + id + ".png", SkinPath(id)))
+    {
         loaded++;
+        RestoreDesign(id);
+    }
     else
     {
         if (restoreBall == prefix + id)
@@ -79,7 +81,7 @@ string RememberBall()
 void ClearEffects()
 {
     ClearInterior();
-    ClearVariant();
+
 }
 
 void Update(float dt)
@@ -109,7 +111,6 @@ void Update(float dt)
     if (reset)
         ClearEffects();
     UpdateInterior(selected, hasBall, x, y, z, dt);
-    UpdateVariant(selected, hasBall, x, y, z, reset ? 0 : dx, reset ? 0 : dy);
     equipped = selected;
     mapNumber = currentMap;
     hadBall = hasBall;

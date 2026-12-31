@@ -1,5 +1,0 @@
-ball hidden
-material led glow #FFFDF6 bright=2.1
-mesh rocket-league.glb node=Body size=79.72199312000001 at=0.0,-0.0,-39.860991544
-mesh rocket-league.glb node=Lens size=81.020243568 at=-11.99925672,-12.064824375999999,-40.510121784 material=led
-mesh rocket-league.glb node=Lamp size=7.292669648 at=30.602540936,30.536882728000002,-3.673830248 material=led

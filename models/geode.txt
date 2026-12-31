@@ -5,12 +5,12 @@ material plum glow #5721AE bright=.8
 animate plum "Light_Emissive_Intensity" .25 1.25 period=4.8 phase=100
 material pink glow #FF66D9 bright=1.2
 animate pink "Light_Emissive_Intensity" .38 1.8 period=4.8
-mesh geode-rock.glb node=Basalt size=98.0000000 at=-0.2045416,-0.1318833,-49.0000000
-mesh geode-rock.glb node=Slate size=97.9846838 at=-0.2111040,-0.0000000,-48.9846838
-mesh geode-rock.glb node=Ochre size=96.4153395 at=-0.2045416,-0.0046311,-40.2962458
-mesh geode-rock.glb node=Quartz size=95.7933269 at=-0.2045416,0.2380147,-38.3717633
-mesh geode-rock.glb node=Cavity size=86.1547495 at=-0.0177267,0.0854363,-32.2576495
-mesh geode-rock.glb node=Amethyst0 size=90.9434972 at=0.8859759,0.2611383,-24.2216161 material=plum
-mesh geode-rock.glb node=Amethyst1 size=89.3254939 at=-0.9151685,-2.1426616,-27.7803237 material=violet
-mesh geode-rock.glb node=Amethyst2 size=86.5725903 at=0.5136743,2.1069699,-27.0709307 material=pink
-mesh geode-rock.glb node=Amethyst3 size=91.1831463 at=-0.7661513,-2.5077930,-23.6418485 material=plum
+mesh geode-rock.glb node=Basalt size=100.0000000 at=-0.2087159,-0.1345748,-50.0000000
+mesh geode-rock.glb node=Slate size=99.9843712 at=-0.2154122,-0.0000000,-49.9843712
+mesh geode-rock.glb node=Ochre size=98.3829995 at=-0.2087159,-0.0047256,-41.1186182
+mesh geode-rock.glb node=Quartz size=97.7482928 at=-0.2087159,0.2428721,-39.1548605
+mesh geode-rock.glb node=Cavity size=87.9130097 at=-0.0180885,0.0871799,-32.9159689
+mesh geode-rock.glb node=Amethyst0 size=92.7994869 at=0.9040570,0.2664677,-24.7159348 material=plum
+mesh geode-rock.glb node=Amethyst1 size=91.1484632 at=-0.9338454,-2.1863894,-28.3472691 material=violet
+mesh geode-rock.glb node=Amethyst2 size=88.3393779 at=0.5241574,2.1499693,-27.6233987 material=pink
+mesh geode-rock.glb node=Amethyst3 size=93.0440268 at=-0.7817870,-2.5589724,-24.1243352 material=plum

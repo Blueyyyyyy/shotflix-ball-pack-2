@@ -4,12 +4,12 @@ material cobalt metal #2D60D0 rough=.18
 material blue plastic #416AAD rough=.23
 material gold metal #FFCC46 rough=.12
 material edge metal #B87626 rough=.36
-mesh glazed.glb node=Glaze material=china size=97.7000000 at=0.0000000,-0.0000000,-48.8500000
-mesh glazed.glb node=Dragon size=97.7000000 at=0.0000000,-0.0000000,-48.0892379
+mesh glazed.glb node=Glaze material=china size=99.0872211 at=0.0000000,-0.0000000,-49.5436105
+mesh glazed.glb node=Dragon size=99.0872211 at=0.0000000,-0.0000000,-48.7720466
 material light glow #FFB732 bright=1.35
-mesh glazed.glb node=Inset material=edge size=97.3422729 at=0.0000000,-5.5012335,-48.8500000
-mesh glazed.glb node=Metal material=gold size=96.4757164 at=0.0000000,-5.3441225,-48.5593256
-mesh glazed.glb node=Light material=light size=92.7130988 at=0.0000000,-5.5585334,-46.6679843
-mesh glazed.glb node=Scrolls material=cobalt size=98.0965252 at=0.0000000,-0.0017374,-49.0422016
+mesh glazed.glb node=Inset material=edge size=98.7244147 at=0.0000000,-5.5793443,-49.5436105
+mesh glazed.glb node=Metal material=gold size=97.8455542 at=0.0000000,-5.4200025,-49.2488089
+mesh glazed.glb node=Light material=light size=94.0295120 at=0.0000000,-5.6374578,-47.3306129
+mesh glazed.glb node=Scrolls material=cobalt size=99.4893765 at=0.0000000,-0.0017621,-49.7385412
 material clearcoat glass #DDEBFF opacity=.055 rough=.09
 sphere clearcoat r=49.3

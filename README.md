@@ -12,11 +12,17 @@ I made 10 custom balls for Ballest of Them All.
 
 Pick a ball in **Customize > Local**. Select Rocket League or PokÃ© Ball to see its dropdown. Open **Settings > Ball description** for the labeled lineup and descriptions.
 
-Requires Ballest Plugin Manager 0.40.5 or newer.
+Requires Ballest Plugin Manager 0.43.0 or newer.
 
-The Home Screen uses simpler models. Full effects play in Customize and in-game. Replays and personal-best ghosts use your selected Public skin.
+Rocket League and Poké Ball use the selected design on the main menu, in Customize, and in races. The pack remembers your choice for each ball. Other balls with animated interiors use simpler models on the main menu. Replays and personal-best ghosts use your selected Public skin.
 
 ## Updates
+
+### v1.1.3
+
+- Rocket League and Poké Ball now use the Plugin Manager’s `Cosmetics::SetBallModel` function. Each ball keeps one tile and uses the game’s own rolling and topper placement. The dropdown swaps the model when you change designs.
+- Pick white, green, or orange lights for Rocket League. For Poké Ball, choose the original, Great, Ultra, Master, Premier, or Dive Ball. Your choices return when you restart the game.
+- Adjusted the model sizes for better topper contact on Rocket League, all six Poké Ball designs, Geode, Blacklight, and Porcelain.
 
 ### v1.1.2
 

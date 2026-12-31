@@ -1,11 +1,11 @@
 ball hidden
 material Upper plastic #E71C26 rough=.2
-mesh capsule.glb node=Upper material=Upper size=97.686567 at=-1.295500,-0.000000,3.099780
+mesh capsule.glb node=Upper material=Upper size=99.6801704 at=-1.3219388,-0.0000000,3.1630408
 material Lower plastic #F7F8FF rough=.2
-mesh capsule.glb node=Lower material=Lower size=97.686567 at=-1.295500,-0.000000,-49.000000
+mesh capsule.glb node=Lower material=Lower size=99.6801704 at=-1.3219388,-0.0000000,-50.0000000
 material Belt plastic #191A20 rough=.2
-mesh capsule.glb node=Belt material=Belt size=93.600000 at=0.000000,-0.000000,-3.450000
+mesh capsule.glb node=Belt material=Belt size=95.5102041 at=0.0000000,-0.0000000,-3.5204082
 material Frame plastic #191A20 rough=.2
-mesh capsule.glb node=Frame material=Frame size=31.600000 at=45.300000,0.000000,-15.800000
+mesh capsule.glb node=Frame material=Frame size=32.2448980 at=46.2244898,0.0000000,-16.1224490
 material Button plastic #E6E9EF rough=.2
-mesh capsule.glb node=Button material=Button size=20.200000 at=48.425000,0.000000,-10.100000
+mesh capsule.glb node=Button material=Button size=20.6122449 at=49.4132653,0.0000000,-10.3061224

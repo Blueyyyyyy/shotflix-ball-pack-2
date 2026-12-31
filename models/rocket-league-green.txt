@@ -1,5 +1,5 @@
 ball hidden
 material led glow #2CFF88 bright=2.1
-mesh rocket-league.glb node=Body size=90.5931740 at=0.0000000,-0.0000000,-45.2965813
-mesh rocket-league.glb node=Lens size=92.0684586 at=-13.6355190,-13.7100277,-46.0342293 material=led
-mesh rocket-league.glb node=Lamp size=8.2871246 at=34.7756147,34.7010031,-4.1748071 material=led
+mesh rocket-league.glb node=Body size=99.6524914 at=0.0000000,-0.0000000,-49.8262394
+mesh rocket-league.glb node=Lens size=101.2753045 at=-14.9990709,-15.0810305,-50.6376522 material=led
+mesh rocket-league.glb node=Lamp size=9.1158371 at=38.2531762,38.1711034,-4.5922878 material=led
