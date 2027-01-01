@@ -18,6 +18,10 @@ Rocket League and Poké Ball use the selected design on the main menu, in Custom
 
 ## Updates
 
+### v1.1.4
+
+Saved the README as UTF-8 so Poké Ball and apostrophes display correctly on GitHub.
+
 ### v1.1.3
 
 - Rocket League and Poké Ball now use the Plugin Manager’s `Cosmetics::SetBallModel` function. Each ball keeps one tile and uses the game’s own rolling and topper placement. The dropdown swaps the model when you change designs.
