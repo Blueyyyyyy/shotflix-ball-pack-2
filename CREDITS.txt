@@ -1,3 +1,7 @@
+If you use or adapt my original ball designs or artwork from ShotFlix Ballpack 2 in a future project, please credit @ShotFlix and link to my GitHub profile.
+
+Ball designs and artwork by @ShotFlix (https://github.com/Blueyyyyyy)
+
 Ball - Rocket League by Jako (https://sketchfab.com/fairlight51)
 Source: https://sketchfab.com/3d-models/ball-rocket-league-2c8911aa1dcd4c53bad842f2d354dfe2
 License: Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/

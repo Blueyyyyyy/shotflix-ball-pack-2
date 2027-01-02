@@ -55,4 +55,8 @@ The host handles finish detection and laser recovery. The pack applies no timing
 
 ## Credits
 
+If you use or adapt my original ball designs or artwork from ShotFlix Ballpack 2 in a future project, please credit @ShotFlix and link to my GitHub profile.
+
+> Ball designs and artwork by @ShotFlix ([GitHub](https://github.com/Blueyyyyyy))
+
 [Ball - Rocket League](https://sketchfab.com/3d-models/ball-rocket-league-2c8911aa1dcd4c53bad842f2d354dfe2) by [Jako](https://sketchfab.com/fairlight51) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). ShotFlix centered and scaled the model, separated the light surfaces, and added selectable emissive colors and a preview.
